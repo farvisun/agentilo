@@ -14,7 +14,7 @@
   <a href="https://github.com/farvisun/agentilo/actions/workflows/ci.yml"><img src="https://github.com/farvisun/agentilo/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/farvisun/agentilo/releases/latest"><img src="https://img.shields.io/github/v/release/farvisun/agentilo?label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-black?logo=apple" alt="macOS 14+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0 license"></a>
 </p>
 
 Agentilo is a free, open-source notch app for macOS 14+. It shows how much of each plan window you have used, whether you are on pace to make it to the reset, and what your agents are doing right now, plus local token statistics. Everything it reads stays on your Mac.
@@ -108,4 +108,4 @@ Token statistics come from `<home>/projects/**/*.jsonl` (Claude), `<home>/sessio
 
 ## License
 
-[MIT](LICENSE). Provider logos are from [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT) and are trademarks of their owners. Agentilo is not affiliated with Anthropic, OpenAI, Anysphere, GitHub or OpenRouter.
+[Apache-2.0](LICENSE). Keep the [NOTICE](NOTICE) in any copy or derivative work. Provider logos are from [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT) and are trademarks of their owners. Agentilo is not affiliated with Anthropic, OpenAI, Anysphere, GitHub or OpenRouter.
